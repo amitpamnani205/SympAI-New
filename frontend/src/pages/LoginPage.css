@@ -1,0 +1,147 @@
+:root {
+  --primary: #2ca6a4;
+  --background: #f8fbfb;
+  --text: #67727a;
+  --accent: #e1e7ea;
+}
+
+.login-root {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--background);
+}
+
+.login-container {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 36px 32px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.06);
+  border: 1px solid var(--accent);
+}
+
+.logo {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.logo h1 {
+  font-size: 22px;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.logo p {
+  font-size: 13px;
+  margin-top: 4px;
+  color: var(--text);
+}
+
+.login-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--accent);
+  outline: none;
+  font-size: 14px;
+  background: #ffffff;
+  transition: border 0.2s ease;
+}
+
+.form-group input:focus {
+  border-color: var(--primary);
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  font-size: 13px;
+}
+
+.actions a {
+  text-decoration: none;
+  color: var(--primary);
+  font-weight: 500;
+}
+
+.login-btn {
+  margin-top: 6px;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: var(--primary);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.login-btn:hover {
+  background: #238e8c;
+}
+
+.divider {
+  margin: 24px 0;
+  text-align: center;
+  font-size: 13px;
+  color: #9aa4ab;
+  position: relative;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  height: 1px;
+  width: 40%;
+  background: var(--accent);
+  position: absolute;
+  top: 50%;
+}
+
+.divider::before {
+  left: 0;
+}
+
+.divider::after {
+  right: 0;
+}
+
+.signup {
+  text-align: center;
+  font-size: 13px;
+}
+
+.signup a {
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+@media (max-width: 480px) {
+  .login-container {
+    padding: 28px 24px;
+  }
+}
+

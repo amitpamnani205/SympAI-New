@@ -1,0 +1,28 @@
+.DS_Store
+*.log
+
+# Env files
+.env
+**/.env
+**/.env.*
+!.env.sample
+!.env.example
+
+# Node / frontend
+node_modules/
+**/node_modules/
+dist/
+build/
+.vite/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Misc
+coverage/
+tmp/

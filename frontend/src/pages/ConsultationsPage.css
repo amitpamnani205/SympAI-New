@@ -1,0 +1,102 @@
+.consultations-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.consultations-title {
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 30px;
+}
+
+.consultation-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.consult-card {
+  background: #ffffff;
+  border: 1.5px solid #e1e7ea;
+  border-radius: 16px;
+  padding: 24px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.consult-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(44, 166, 164, 0.08);
+  border-color: #2ca6a4;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.consult-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.case-id {
+  font-weight: 800;
+  color: #2ca6a4;
+}
+
+.status-tag {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 6px;
+  text-transform: uppercase;
+}
+
+.completed {
+  background: #e6fffa;
+  color: #2c7a7b;
+}
+
+.active {
+  background: #ebf8ff;
+  color: #2b6cb0;
+}
+
+.timestamp {
+  font-size: 13px;
+  color: #67727a;
+  margin-bottom: 8px;
+}
+
+.summary {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.case-subtitle {
+  font-size: 14px;
+  color: #475569;
+  margin: -8px 0 10px;
+}
+
+.case-created {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1.5px solid #f8fbfb;
+  padding-top: 15px;
+  font-size: 13px;
+  color: #67727a;
+}
+
+
